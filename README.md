@@ -7,6 +7,12 @@
 
 This branch contains the **Kelo Robile** part of the project. A rule-based wall-following controller drives the robot along a wall and around a pillar. The recorded signals are turned into qualitative words, and **Popper** (ILP) learns one short, interpretable rule per controller phase.
 
+## Demo video
+
+[▶ Kelo Robile wall following and pillar avoidance](video/robile_demo.mp4)
+
+The video shows the Kelo Robile running the wall-following controller: it approaches the wall, follows it, detects the pillar, drives around it and returns to the wall.
+
 ## Robot and task
 
 - **Robot:** Kelo Robile (holonomic: drives forward and sideways), ROS 2 Humble
