@@ -1,0 +1,4 @@
+pandas
+numpy
+matplotlib
+# Popper 4.x and SWI-Prolog: see README (Reproduction)

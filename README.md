@@ -68,7 +68,8 @@ This repository is organized into multiple branches:
   - Joint signal processing
   - ILP models for pick-and-place tasks
 
-- **mobile**  
+- **robile** ([project files and setup](robile/README.md))
+
   Contains:
   - Mobile robot datasets
   - Navigation behavior analysis
