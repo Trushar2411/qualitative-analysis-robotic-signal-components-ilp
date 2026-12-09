@@ -1,0 +1,9 @@
+phase,joint1_effort,joint1_effort_dominant_fraction,joint1_effort_ramp_up_count,joint1_effort_ramp_down_count,joint1_effort_constant_count,joint2_effort,joint2_effort_dominant_fraction,joint2_effort_ramp_up_count,joint2_effort_ramp_down_count,joint2_effort_constant_count,joint3_effort,joint3_effort_dominant_fraction,joint3_effort_ramp_up_count,joint3_effort_ramp_down_count,joint3_effort_constant_count,joint4_effort,joint4_effort_dominant_fraction,joint4_effort_ramp_up_count,joint4_effort_ramp_down_count,joint4_effort_constant_count,joint5_effort,joint5_effort_dominant_fraction,joint5_effort_ramp_up_count,joint5_effort_ramp_down_count,joint5_effort_constant_count,joint6_effort,joint6_effort_dominant_fraction,joint6_effort_ramp_up_count,joint6_effort_ramp_down_count,joint6_effort_constant_count
+home,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0
+gripper_opening,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0
+pick,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0
+gripper_closing,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0
+lift,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0
+place,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0
+retract,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0
+return_home,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0,unavailable,,0,0,0

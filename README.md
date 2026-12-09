@@ -61,7 +61,8 @@ This repository is organized into multiple branches:
   - Methodology
   - Shared code and utilities
 
-- **xarm**  
+- **xarm** ([project files and setup](xarm/README.md))
+
   Contains:
   - Manipulator-specific experiments
   - Joint signal processing

@@ -1,0 +1,9 @@
+phase,joint1_velocity,joint1_velocity_dominant_fraction,joint1_velocity_ramp_up_count,joint1_velocity_ramp_down_count,joint1_velocity_constant_count,joint2_velocity,joint2_velocity_dominant_fraction,joint2_velocity_ramp_up_count,joint2_velocity_ramp_down_count,joint2_velocity_constant_count,joint3_velocity,joint3_velocity_dominant_fraction,joint3_velocity_ramp_up_count,joint3_velocity_ramp_down_count,joint3_velocity_constant_count,joint4_velocity,joint4_velocity_dominant_fraction,joint4_velocity_ramp_up_count,joint4_velocity_ramp_down_count,joint4_velocity_constant_count,joint5_velocity,joint5_velocity_dominant_fraction,joint5_velocity_ramp_up_count,joint5_velocity_ramp_down_count,joint5_velocity_constant_count,joint6_velocity,joint6_velocity_dominant_fraction,joint6_velocity_ramp_up_count,joint6_velocity_ramp_down_count,joint6_velocity_constant_count
+home,constant,1.0,0,0,59,constant,1.0,0,0,59,constant,1.0,0,0,59,constant,1.0,0,0,59,constant,1.0,0,0,59,constant,1.0,0,0,59
+gripper_opening,constant,1.0,0,0,58,constant,1.0,0,0,58,constant,1.0,0,0,58,constant,1.0,0,0,58,constant,1.0,0,0,58,constant,1.0,0,0,58
+pick,constant,1.0,0,0,80,constant,1.0,0,0,80,constant,1.0,0,0,80,constant,1.0,0,0,80,constant,1.0,0,0,80,constant,1.0,0,0,80
+gripper_closing,constant,1.0,0,0,29,constant,1.0,0,0,29,constant,1.0,0,0,29,constant,1.0,0,0,29,constant,1.0,0,0,29,constant,1.0,0,0,29
+lift,constant,1.0,0,0,52,constant,1.0,0,0,52,constant,1.0,0,0,52,constant,1.0,0,0,52,constant,1.0,0,0,52,constant,1.0,0,0,52
+place,constant,1.0,0,0,50,constant,1.0,0,0,50,constant,1.0,0,0,50,constant,1.0,0,0,50,constant,1.0,0,0,50,constant,1.0,0,0,50
+retract,constant,1.0,0,0,50,constant,1.0,0,0,50,constant,1.0,0,0,50,constant,1.0,0,0,50,constant,1.0,0,0,50,constant,1.0,0,0,50
+return_home,constant,1.0,0,0,60,constant,1.0,0,0,60,constant,1.0,0,0,60,constant,1.0,0,0,60,constant,1.0,0,0,60,constant,1.0,0,0,60
